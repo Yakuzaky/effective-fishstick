@@ -1,0 +1,179 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/1999/REC-html401-19991224/strict.dtd">
+<html>
+<head>
+<META http-equiv=Content-Type content="text/html; charset=UTF-8">
+<title>Exported from Notepad++</title>
+<style type="text/css">
+span {
+	font-family: 'Courier New';
+	font-size: 10pt;
+	color: #000000;
+}
+.sc0 {
+	font-weight: bold;
+}
+.sc1 {
+	color: #0000FF;
+}
+.sc3 {
+	color: #FF0000;
+}
+.sc6 {
+	font-weight: bold;
+	color: #8000FF;
+}
+.sc8 {
+}
+.sc11 {
+	color: #0000FF;
+}
+.sc21 {
+	background: #A6CAF0;
+}
+.sc26 {
+}
+.sc40 {
+}
+.sc41 {
+	background: #F2F4FF;
+}
+.sc43 {
+	color: #008000;
+	background: #F2F4FF;
+}
+.sc45 {
+	color: #FF0000;
+	background: #F2F4FF;
+}
+.sc46 {
+	background: #F2F4FF;
+}
+.sc47 {
+	font-weight: bold;
+	font-style: italic;
+	color: #000080;
+	background: #F2F4FF;
+}
+.sc48 {
+	color: #808080;
+	background: #F2F4FF;
+}
+.sc50 {
+	font-weight: bold;
+	background: #F2F4FF;
+}
+</style>
+</head>
+<body>
+<div style="float: left; white-space: pre; line-height: 1; background: #FFFFFF; "><span class="sc21">&lt;!</span><span class="sc26">DOCTYPE html</span><span class="sc21">&gt;</span><span class="sc0">
+</span><span class="sc1">&lt;html</span><span class="sc8"> </span><span class="sc3">lang</span><span class="sc8">=</span><span class="sc6">"en"</span><span class="sc1">&gt;</span><span class="sc0">
+</span><span class="sc1">&lt;head&gt;</span><span class="sc0">
+  </span><span class="sc1">&lt;meta</span><span class="sc8"> </span><span class="sc3">charset</span><span class="sc8">=</span><span class="sc6">"UTF-8"</span><span class="sc8"> </span><span class="sc11">/&gt;</span><span class="sc0">
+  </span><span class="sc1">&lt;title&gt;</span><span class="sc0">Word Guess Game</span><span class="sc1">&lt;/title&gt;</span><span class="sc0">
+  </span><span class="sc1">&lt;style&gt;</span><span class="sc0">
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .game {
+      background: white;
+      padding: 20px;
+      width: 320px;
+      text-align: center;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      margin-bottom: 10px;
+    }
+
+    input {
+      padding: 8px;
+      width: 90%;
+      margin-top: 10px;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 8px 15px;
+      cursor: pointer;
+    }
+
+    .message {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .score {
+      margin-top: 15px;
+    }
+  </span><span class="sc1">&lt;/style&gt;</span><span class="sc0">
+</span><span class="sc1">&lt;/head&gt;</span><span class="sc0">
+</span><span class="sc1">&lt;body&gt;</span><span class="sc0">
+
+  </span><span class="sc1">&lt;div</span><span class="sc8"> </span><span class="sc3">class</span><span class="sc8">=</span><span class="sc6">"game"</span><span class="sc1">&gt;</span><span class="sc0">
+    </span><span class="sc1">&lt;h1&gt;</span><span class="sc0">Word Guess Game</span><span class="sc1">&lt;/h1&gt;</span><span class="sc0">
+    </span><span class="sc1">&lt;p&gt;</span><span class="sc0">Hint: </span><span class="sc1">&lt;span</span><span class="sc8"> </span><span class="sc3">id</span><span class="sc8">=</span><span class="sc6">"hint"</span><span class="sc1">&gt;&lt;/span&gt;&lt;/p&gt;</span><span class="sc0">
+
+    </span><span class="sc1">&lt;input</span><span class="sc8"> </span><span class="sc3">type</span><span class="sc8">=</span><span class="sc6">"text"</span><span class="sc8"> </span><span class="sc3">id</span><span class="sc8">=</span><span class="sc6">"guessInput"</span><span class="sc8"> </span><span class="sc3">placeholder</span><span class="sc8">=</span><span class="sc6">"Enter your guess"</span><span class="sc8"> </span><span class="sc11">/&gt;</span><span class="sc0">
+    </span><span class="sc1">&lt;br</span><span class="sc8"> </span><span class="sc11">/&gt;</span><span class="sc0">
+
+    </span><span class="sc1">&lt;button</span><span class="sc8"> </span><span class="sc3">onclick</span><span class="sc8">=</span><span class="sc6">"checkGuess()"</span><span class="sc1">&gt;</span><span class="sc0">Submit Guess</span><span class="sc1">&lt;/button&gt;</span><span class="sc0">
+    </span><span class="sc1">&lt;button</span><span class="sc8"> </span><span class="sc3">onclick</span><span class="sc8">=</span><span class="sc6">"newWord()"</span><span class="sc1">&gt;</span><span class="sc0">New Word</span><span class="sc1">&lt;/button&gt;</span><span class="sc0">
+
+    </span><span class="sc1">&lt;div</span><span class="sc8"> </span><span class="sc3">class</span><span class="sc8">=</span><span class="sc6">"message"</span><span class="sc8"> </span><span class="sc3">id</span><span class="sc8">=</span><span class="sc6">"message"</span><span class="sc1">&gt;&lt;/div&gt;</span><span class="sc0">
+    </span><span class="sc1">&lt;div</span><span class="sc8"> </span><span class="sc3">class</span><span class="sc8">=</span><span class="sc6">"score"</span><span class="sc1">&gt;</span><span class="sc0">Score: </span><span class="sc1">&lt;span</span><span class="sc8"> </span><span class="sc3">id</span><span class="sc8">=</span><span class="sc6">"score"</span><span class="sc1">&gt;</span><span class="sc0">0</span><span class="sc1">&lt;/span&gt;&lt;/div&gt;</span><span class="sc0">
+  </span><span class="sc1">&lt;/div&gt;</span><span class="sc0">
+
+  </span><span class="sc1">&lt;script&gt;</span><span class="sc40">
+</span><span class="sc41">    </span><span class="sc47">const</span><span class="sc41"> </span><span class="sc46">words</span><span class="sc41"> </span><span class="sc50">=</span><span class="sc41"> </span><span class="sc50">[</span><span class="sc41">
+      </span><span class="sc50">{</span><span class="sc41"> </span><span class="sc46">word</span><span class="sc50">:</span><span class="sc41"> </span><span class="sc48">"javascript"</span><span class="sc50">,</span><span class="sc41"> </span><span class="sc46">hint</span><span class="sc50">:</span><span class="sc41"> </span><span class="sc48">"A popular programming language"</span><span class="sc41"> </span><span class="sc50">},</span><span class="sc41">
+      </span><span class="sc50">{</span><span class="sc41"> </span><span class="sc46">word</span><span class="sc50">:</span><span class="sc41"> </span><span class="sc48">"browser"</span><span class="sc50">,</span><span class="sc41"> </span><span class="sc46">hint</span><span class="sc50">:</span><span class="sc41"> </span><span class="sc48">"Where web apps run"</span><span class="sc41"> </span><span class="sc50">},</span><span class="sc41">
+      </span><span class="sc50">{</span><span class="sc41"> </span><span class="sc46">word</span><span class="sc50">:</span><span class="sc41"> </span><span class="sc48">"html"</span><span class="sc50">,</span><span class="sc41"> </span><span class="sc46">hint</span><span class="sc50">:</span><span class="sc41"> </span><span class="sc48">"Markup language for the web"</span><span class="sc41"> </span><span class="sc50">},</span><span class="sc41">
+      </span><span class="sc50">{</span><span class="sc41"> </span><span class="sc46">word</span><span class="sc50">:</span><span class="sc41"> </span><span class="sc48">"css"</span><span class="sc50">,</span><span class="sc41"> </span><span class="sc46">hint</span><span class="sc50">:</span><span class="sc41"> </span><span class="sc48">"Used for styling web pages"</span><span class="sc41"> </span><span class="sc50">},</span><span class="sc41">
+      </span><span class="sc50">{</span><span class="sc41"> </span><span class="sc46">word</span><span class="sc50">:</span><span class="sc41"> </span><span class="sc48">"netlify"</span><span class="sc50">,</span><span class="sc41"> </span><span class="sc46">hint</span><span class="sc50">:</span><span class="sc41"> </span><span class="sc48">"A platform for hosting static sites"</span><span class="sc41"> </span><span class="sc50">}</span><span class="sc41">
+    </span><span class="sc50">];</span><span class="sc41">
+
+    </span><span class="sc47">let</span><span class="sc41"> </span><span class="sc46">currentWord</span><span class="sc41"> </span><span class="sc50">=</span><span class="sc41"> </span><span class="sc48">""</span><span class="sc50">;</span><span class="sc41">
+    </span><span class="sc47">let</span><span class="sc41"> </span><span class="sc46">score</span><span class="sc41"> </span><span class="sc50">=</span><span class="sc41"> </span><span class="sc45">0</span><span class="sc50">;</span><span class="sc41">
+
+    </span><span class="sc47">function</span><span class="sc41"> </span><span class="sc46">newWord</span><span class="sc50">()</span><span class="sc41"> </span><span class="sc50">{</span><span class="sc41">
+      </span><span class="sc47">const</span><span class="sc41"> </span><span class="sc46">random</span><span class="sc41"> </span><span class="sc50">=</span><span class="sc41"> </span><span class="sc46">Math.floor</span><span class="sc50">(</span><span class="sc46">Math.random</span><span class="sc50">()</span><span class="sc41"> </span><span class="sc50">*</span><span class="sc41"> </span><span class="sc46">words.length</span><span class="sc50">);</span><span class="sc41">
+      </span><span class="sc46">currentWord</span><span class="sc41"> </span><span class="sc50">=</span><span class="sc41"> </span><span class="sc46">words</span><span class="sc50">[</span><span class="sc46">random</span><span class="sc50">].</span><span class="sc46">word</span><span class="sc50">;</span><span class="sc41">
+      </span><span class="sc46">document.getElementById</span><span class="sc50">(</span><span class="sc48">"hint"</span><span class="sc50">).</span><span class="sc46">textContent</span><span class="sc41"> </span><span class="sc50">=</span><span class="sc41"> </span><span class="sc46">words</span><span class="sc50">[</span><span class="sc46">random</span><span class="sc50">].</span><span class="sc46">hint</span><span class="sc50">;</span><span class="sc41">
+      </span><span class="sc46">document.getElementById</span><span class="sc50">(</span><span class="sc48">"message"</span><span class="sc50">).</span><span class="sc46">textContent</span><span class="sc41"> </span><span class="sc50">=</span><span class="sc41"> </span><span class="sc48">""</span><span class="sc50">;</span><span class="sc41">
+      </span><span class="sc46">document.getElementById</span><span class="sc50">(</span><span class="sc48">"guessInput"</span><span class="sc50">).</span><span class="sc46">value</span><span class="sc41"> </span><span class="sc50">=</span><span class="sc41"> </span><span class="sc48">""</span><span class="sc50">;</span><span class="sc41">
+    </span><span class="sc50">}</span><span class="sc41">
+
+    </span><span class="sc47">function</span><span class="sc41"> </span><span class="sc46">checkGuess</span><span class="sc50">()</span><span class="sc41"> </span><span class="sc50">{</span><span class="sc41">
+      </span><span class="sc47">const</span><span class="sc41"> </span><span class="sc46">guess</span><span class="sc41"> </span><span class="sc50">=</span><span class="sc41"> </span><span class="sc46">document.getElementById</span><span class="sc50">(</span><span class="sc48">"guessInput"</span><span class="sc50">).</span><span class="sc46">value.toLowerCase</span><span class="sc50">();</span><span class="sc41">
+
+      </span><span class="sc47">if</span><span class="sc41"> </span><span class="sc50">(!</span><span class="sc46">guess</span><span class="sc50">)</span><span class="sc41"> </span><span class="sc50">{</span><span class="sc41">
+        </span><span class="sc46">document.getElementById</span><span class="sc50">(</span><span class="sc48">"message"</span><span class="sc50">).</span><span class="sc46">textContent</span><span class="sc41"> </span><span class="sc50">=</span><span class="sc41"> </span><span class="sc48">"Please enter a guess!"</span><span class="sc50">;</span><span class="sc41">
+        </span><span class="sc47">return</span><span class="sc50">;</span><span class="sc41">
+      </span><span class="sc50">}</span><span class="sc41">
+
+      </span><span class="sc47">if</span><span class="sc41"> </span><span class="sc50">(</span><span class="sc46">guess</span><span class="sc41"> </span><span class="sc50">===</span><span class="sc41"> </span><span class="sc46">currentWord</span><span class="sc50">)</span><span class="sc41"> </span><span class="sc50">{</span><span class="sc41">
+        </span><span class="sc46">document.getElementById</span><span class="sc50">(</span><span class="sc48">"message"</span><span class="sc50">).</span><span class="sc46">textContent</span><span class="sc41"> </span><span class="sc50">=</span><span class="sc41"> </span><span class="sc48">"Correct! 🎉"</span><span class="sc50">;</span><span class="sc41">
+        </span><span class="sc46">score</span><span class="sc50">++;</span><span class="sc41">
+        </span><span class="sc46">document.getElementById</span><span class="sc50">(</span><span class="sc48">"score"</span><span class="sc50">).</span><span class="sc46">textContent</span><span class="sc41"> </span><span class="sc50">=</span><span class="sc41"> </span><span class="sc46">score</span><span class="sc50">;</span><span class="sc41">
+        </span><span class="sc46">newWord</span><span class="sc50">();</span><span class="sc41">
+      </span><span class="sc50">}</span><span class="sc41"> </span><span class="sc47">else</span><span class="sc41"> </span><span class="sc50">{</span><span class="sc41">
+        </span><span class="sc46">document.getElementById</span><span class="sc50">(</span><span class="sc48">"message"</span><span class="sc50">).</span><span class="sc46">textContent</span><span class="sc41"> </span><span class="sc50">=</span><span class="sc41"> </span><span class="sc48">"Wrong guess ❌ Try again."</span><span class="sc50">;</span><span class="sc41">
+      </span><span class="sc50">}</span><span class="sc41">
+    </span><span class="sc50">}</span><span class="sc41">
+
+    </span><span class="sc43">// Start game on load</span><span class="sc41">
+    </span><span class="sc46">newWord</span><span class="sc50">();</span><span class="sc41">
+  </span><span class="sc1">&lt;/script&gt;</span><span class="sc0">
+
+</span><span class="sc1">&lt;/body&gt;</span><span class="sc0">
+</span><span class="sc1">&lt;/html&gt;</span><span class="sc0">
+</span></div></body>
+</html>
